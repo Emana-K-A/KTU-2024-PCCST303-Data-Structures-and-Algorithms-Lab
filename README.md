@@ -14,7 +14,7 @@ It covers fundamental and advanced data structures, algorithms, problem-solving 
 ## List of Experiments
 
 | No. | Experiment |
-
+|---|---|
 | 01 | Sparse Polynomial and Matrix Operations |
 | 02 | Sparse Matrix Transpose and Addition |
 | 03 | Stack Applications – Infix, Postfix and Prefix |
